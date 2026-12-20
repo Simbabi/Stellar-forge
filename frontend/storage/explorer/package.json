@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Persistent volume utilization & I/O benchmark explorer (#95)",
   "scripts": {
-    "dev": "node init && node initiate && vite",
-    "build": "node init && node initiate && tsc && vite build",
+    "dev": "node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest"

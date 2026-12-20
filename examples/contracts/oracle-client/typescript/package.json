@@ -8,7 +8,7 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "build": "node init && node initiate && tsc",
+    "build": "node initiate && node initiate && tsc",
     "test": "tsc && node --test dist/*.test.js",
     "example": "tsc && node dist/example.js"
   },
